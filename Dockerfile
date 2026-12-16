@@ -1,6 +1,6 @@
-FROM python:3.12.9-alpine
+FROM python:3.12-alpine
 
-RUN apk --no-cache add curl sudo
+RUN apk --no-cache upgrade && apk --no-cache add curl sudo
 RUN apk add --no-cache tzdata
 ENV TZ=Europe/Madrid
 

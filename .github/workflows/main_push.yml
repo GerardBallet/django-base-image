@@ -1,6 +1,10 @@
 on:
   push:
     branches: [main]
+  # Reconstrucción semanal para recoger los parches de seguridad de la imagen de origen
+  schedule:
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
 name: Push beta image
 env:
   IMAGE_NAME: django_base
